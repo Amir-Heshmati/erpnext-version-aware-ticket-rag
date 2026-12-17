@@ -4,7 +4,7 @@ Find a documented ERPNext fix from an exact software version and a natural-langu
 
 ## Two-version demo
 
-In the final Colab cell, select **۱. یک خطا در دو نسخه** and run the cell. The demo sends the same question with two different version values:
+In the final Colab cell, select the first numbered option (the two-version example) and run the cell. The demo sends the same question with two different version values:
 
 > Purchase Receipt shows an incorrect billed percentage when landed cost follows the purchase invoice rate. How should the billed proportion be calculated?
 
@@ -20,7 +20,7 @@ The documented fix calculates the billed proportion from quantities when landed 
 1. Download [erpnext_ticket_rag.ipynb](erpnext_ticket_rag.ipynb) and both CSVs listed below. Open [Google Colab](https://colab.research.google.com/), choose **File → Upload notebook**, and select the notebook.
 2. In Colab's **Files** panel, upload [erpnext_tickets.csv](erpnext_tickets.csv) and [erpnext_tickets_expanded.csv](erpnext_tickets_expanded.csv) to the runtime's root working directory. Keep their original names.
 3. Choose **Runtime → Run all**. The first run installs Python dependencies and downloads the embedding and language models. Upload the CSVs again after starting a fresh runtime.
-4. The last cell runs all preset examples by default (**هر سه نمونه**). To ask your own question, choose **ورودی دستی**, fill in `version` and `question`, and run that cell again. Use an exact version from the `affected_version` column.
+4. The last cell runs all preset examples by default. To ask your own question, choose the last option in the mode menu (manual input), fill in `version` and `question`, and run that cell again. Use an exact version from the `affected_version` column.
 
 ## How it works
 
@@ -62,6 +62,8 @@ python scripts/replay_original_path.py --results eval/bilingual-v3
 python scripts/summarize_evidence.py --results eval/bilingual-v3/original-path-replay --test eval/test-v3.jsonl
 ```
 
+The [Persian export retest](eval/export-retest/README.md) reports live Colab results for 32 questions, including the fresh wording suite.
+
 ## Data
 
 - [erpnext_tickets.csv](erpnext_tickets.csv) is the initial collection used in the first notebook sections.
@@ -69,4 +71,4 @@ python scripts/summarize_evidence.py --results eval/bilingual-v3/original-path-r
 
 The records summarize public [ERPNext issues and pull requests](https://github.com/frappe/erpnext). Each row links to the original issue and the fix. Use the linked pull request to review the change for its branch.
 
-**Author** Amir Heshmati (امیر حشمتی)
+**Author** Amir Heshmati

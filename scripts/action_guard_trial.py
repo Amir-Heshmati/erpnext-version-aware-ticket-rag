@@ -8,8 +8,8 @@ from replay_original_path import keep
 from requested_action_guard import missing_operations
 
 
-def compare(scope, tickets, evaluation, output, write_json, sha256, *, unseen=False):
-    version = "v4" if unseen else "v3"
+def compare(scope, tickets, evaluation, output, write_json, sha256, *, unseen=False, test_version=None):
+    version = test_version or ("v4" if unseen else "v3")
     test = evaluation / f"test-{version}.jsonl"
     manifest = json.loads((evaluation / f"test-{version}-manifest.json").read_text(encoding="utf-8"))
     if sha256(test) != manifest["test_sha256"] or sha256(evaluation / ("corpus-v4.csv" if unseen else "corpus-v1.csv")) != manifest["corpus_sha256"]:

@@ -89,17 +89,20 @@ def main():
     modes.add_argument("--bilingual-trial", action="store_true")
     modes.add_argument("--action-guard-trial", action="store_true")
     parser.add_argument("--unseen", action="store_true", help="Use test-v4 with the action guard trial")
+    parser.add_argument("--fresh-actions", action="store_true", help="Run test-v5 with the action guard")
     parser.add_argument("--dev-audit", type=Path, help="Reuse recorded development margins for a relevance trial")
     args = parser.parse_args()
     if args.dev_audit and not args.relevance_trial:
         parser.error("--dev-audit requires --relevance-trial")
+    if args.fresh_actions and not args.unseen:
+        parser.error("--fresh-actions requires --unseen")
     if args.unseen and not args.action_guard_trial:
         parser.error("--unseen requires --action-guard-trial")
     args.output.mkdir(parents=True, exist_ok=True)
     corpus = EVAL / ("corpus-v4.csv" if args.unseen else "corpus-v1.csv")
-    test = EVAL / ("test-v4.jsonl" if args.unseen else "test-v1.jsonl")
+    test = EVAL / ("test-v5.jsonl" if args.fresh_actions else "test-v4.jsonl" if args.unseen else "test-v1.jsonl")
     notebook = ROOT / "erpnext_ticket_rag.ipynb"
-    manifest = json.loads((EVAL / ("test-v4-manifest.json" if args.unseen else "test-v1-manifest.json")).read_text(encoding="utf-8"))
+    manifest = json.loads(test.with_name(f"{test.stem}-manifest.json").read_text(encoding="utf-8"))
     for path, key in [(corpus, "corpus_sha256"), (test, "test_sha256")]:
         if sha256(path) != manifest[key]:
             raise ValueError(f"{path.name} differs from its frozen hash")
@@ -192,7 +195,7 @@ def main():
     if args.action_guard_trial:
         from action_guard_trial import compare
 
-        compare(scope, tickets, EVAL, args.output, write_json, sha256, unseen=args.unseen)
+        compare(scope, tickets, EVAL, args.output, write_json, sha256, unseen=args.unseen, test_version="v5" if args.fresh_actions else None)
         return
     if args.bilingual_trial:
         from bilingual_trial import compare

@@ -54,3 +54,5 @@ The diagnostic runner records retrieval and the cosine gate first. On eligible c
 ## Bilingual follow-up
 
 The [test-v2 pilot](evidence-v2/README.md) evaluated separate feature and symptom checks. The [test-v3 pilot](bilingual-v3/README.md) evaluated a multilingual fallback with new question wording and previously evaluated defect families. The [original-path veto replay](bilingual-v3/original-path-replay/README.md) applies a rule selected on development to the archived test-v3 Colab scores and reuses the saved answer text. The replay and scoring commands are in the [main README](../README.md#bilingual-answer-evaluation).
+
+The [Persian export retest](export-retest/README.md) records the live Colab reruns of test-v3 and test-v4, plus new bilingual wording in test-v5.

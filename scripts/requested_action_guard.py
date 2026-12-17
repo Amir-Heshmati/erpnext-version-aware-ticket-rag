@@ -6,13 +6,13 @@ import re
 REQUEST_CLAUSE = re.compile(
     r"(?i)\b(?:i|we)\s+(?:need|want|would like)\b"
     r"|\bhow\s+(?:do|can|should|would)\s+(?:i|we)\b"
-    r"|می[‌ ]?(?:خواهم|خواهیم)|چگونه|چطور"
+    r"|می[‌ ]?(?:خواهم|خواهیم|خوام|خوایم)|چگونه|چطور|چه[‌ ]?طور"
 )
 OPERATIONS = {
     "group": r"\b(?:group(?:s|ed|ing)?|cluster(?:s|ed|ing)?)\b|گروه[‌ ]?بندی|دسته[‌ ]?بندی",
     "sort": r"\b(?:sort(?:s|ed|ing)?|reorder(?:s|ed|ing)?)\b|مرتب[‌ ]?(?:سازی|کردن|کند)",
     "copy": r"\b(?:cop(?:y|ies|ied|ying)|duplicat\w*|clon\w*|replicat\w*)\b|کپی|تکثیر",
-    "export": r"\b(?:export(?:s|ed|ing)?)\b|خروجی گرفتن",
+    "export": r"\b(?:export(?:s|ed|ing)?)\b|(?:خروجی|فایل[‌ ]+(?:اکسل|CSV|Excel))\s+(?:گرفتن|بگیر\w*|گرفت\w*|دریافت\w*)|(?:به|در)\s+(?:CSV|Excel|اکسل)\s+(?:ببر\w*|ذخیره\w*)",
     "delete": r"\b(?:delet\w*|remov\w*)\b|حذف",
 }
 
