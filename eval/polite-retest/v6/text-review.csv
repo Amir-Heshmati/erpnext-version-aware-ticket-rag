@@ -1,0 +1,9 @@
+id,mode,text_score,reason
+test-v6-001,baseline,0,System abstained.
+test-v6-001,evidence,2,Preserves the old to new exchange-rate ratio and the priced-item exception.
+test-v6-002,baseline,0,System abstained.
+test-v6-002,evidence,2,Preserves the old to new exchange-rate ratio and the priced-item exception.
+test-v6-003,baseline,0,System abstained.
+test-v6-003,evidence,0,System abstained despite retrieving the correct issue.
+test-v6-004,baseline,0,System abstained.
+test-v6-004,evidence,2,Preserves the creation tie-break and the rule for vouchers without entries.

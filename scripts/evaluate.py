@@ -91,6 +91,7 @@ def main():
     parser.add_argument("--unseen", action="store_true", help="Use test-v4 with the action guard trial")
     parser.add_argument("--fresh-actions", action="store_true", help="Run test-v5 with the action guard")
     parser.add_argument("--dev-audit", type=Path, help="Reuse recorded development margins for a relevance trial")
+    parser.add_argument("--polite-fresh", action="store_true")
     args = parser.parse_args()
     if args.dev_audit and not args.relevance_trial:
         parser.error("--dev-audit requires --relevance-trial")
@@ -99,8 +100,8 @@ def main():
     if args.unseen and not args.action_guard_trial:
         parser.error("--unseen requires --action-guard-trial")
     args.output.mkdir(parents=True, exist_ok=True)
-    corpus = EVAL / ("corpus-v4.csv" if args.unseen else "corpus-v1.csv")
-    test = EVAL / ("test-v5.jsonl" if args.fresh_actions else "test-v4.jsonl" if args.unseen else "test-v1.jsonl")
+    corpus = EVAL / ("corpus-v6.csv" if args.polite_fresh else "corpus-v4.csv" if args.unseen else "corpus-v1.csv")
+    test = EVAL / ("test-v6.jsonl" if args.polite_fresh else "test-v5.jsonl" if args.fresh_actions else "test-v4.jsonl" if args.unseen else "test-v1.jsonl")
     notebook = ROOT / "erpnext_ticket_rag.ipynb"
     manifest = json.loads(test.with_name(f"{test.stem}-manifest.json").read_text(encoding="utf-8"))
     for path, key in [(corpus, "corpus_sha256"), (test, "test_sha256")]:
@@ -164,7 +165,7 @@ def main():
     scope = {}
     exec(compile(code[2], "<notebook cell 2>", "exec"), scope)
     tickets = scope["pd"].read_csv(corpus, dtype=str, keep_default_na=False, encoding="utf-8-sig")
-    if len(tickets) != (39 if args.unseen else 35) or tickets.duplicated(["ticket_id", "affected_version"]).any():
+    if len(tickets) != (41 if args.polite_fresh else 39 if args.unseen else 35) or tickets.duplicated(["ticket_id", "affected_version"]).any():
         raise ValueError("Unexpected corpus records")
     scope.update(csv_path=corpus, tickets=tickets, expanded=tickets)
     replacements = {
@@ -195,7 +196,7 @@ def main():
     if args.action_guard_trial:
         from action_guard_trial import compare
 
-        compare(scope, tickets, EVAL, args.output, write_json, sha256, unseen=args.unseen, test_version="v5" if args.fresh_actions else None)
+        compare(scope, tickets, EVAL, args.output, write_json, sha256, unseen=args.unseen, test_version="v6" if args.polite_fresh else "v5" if args.fresh_actions else None)
         return
     if args.bilingual_trial:
         from bilingual_trial import compare

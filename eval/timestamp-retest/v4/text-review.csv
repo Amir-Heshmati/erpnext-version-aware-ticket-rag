@@ -1,0 +1,17 @@
+id,mode,text_score,reason
+test-v4-001,baseline,2,Answer preserves the full claim and cites the matching branch fix.
+test-v4-001,evidence,2,Answer preserves the full claim and cites the matching branch fix.
+test-v4-002,baseline,2,Answer preserves the full claim and cites the matching branch fix.
+test-v4-002,evidence,2,Answer preserves the full claim and cites the matching branch fix.
+test-v4-003,baseline,0,The system abstained on a documented issue.
+test-v4-003,evidence,0,The system abstained on a documented issue.
+test-v4-004,baseline,0,The system abstained on a documented issue.
+test-v4-004,evidence,2,Answer preserves the full claim and cites the matching branch fix.
+test-v4-005,baseline,0,The system abstained on a documented issue.
+test-v4-005,evidence,2,Answer preserves the full claim and cites the matching branch fix.
+test-v4-006,baseline,2,Answer preserves the full claim and cites the matching branch fix.
+test-v4-006,evidence,2,Answer preserves the full claim and cites the matching branch fix.
+test-v4-007,baseline,0,The system abstained on a documented issue.
+test-v4-007,evidence,0,The system abstained on a documented issue.
+test-v4-008,baseline,2,Answer preserves the full claim and cites the matching branch fix.
+test-v4-008,evidence,2,Answer preserves the full claim and cites the matching branch fix.

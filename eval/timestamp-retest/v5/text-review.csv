@@ -1,0 +1,5 @@
+id,mode,text_score,reason
+test-v5-001,baseline,2,The answer identifies the missing exchange rate instead of dividing by zero and cites the correct fix.
+test-v5-001,evidence,2,The answer identifies the missing exchange rate instead of dividing by zero and cites the correct fix.
+test-v5-002,baseline,0,System abstained on the documented Asset Repair issue.
+test-v5-002,evidence,0,System abstained on the documented Asset Repair issue.

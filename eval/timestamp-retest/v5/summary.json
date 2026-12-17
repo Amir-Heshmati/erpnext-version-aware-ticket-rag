@@ -1,0 +1,46 @@
+{
+  "baseline": {
+    "complete_with_citation": [
+      1,
+      2
+    ],
+    "correct_citation": [
+      1,
+      2
+    ],
+    "unsupported_abstained": [
+      2,
+      4
+    ],
+    "answerable_abstained": [
+      1,
+      2
+    ],
+    "partial_text": [
+      0,
+      2
+    ]
+  },
+  "evidence": {
+    "complete_with_citation": [
+      1,
+      2
+    ],
+    "correct_citation": [
+      1,
+      2
+    ],
+    "unsupported_abstained": [
+      4,
+      4
+    ],
+    "answerable_abstained": [
+      1,
+      2
+    ],
+    "partial_text": [
+      0,
+      2
+    ]
+  }
+}

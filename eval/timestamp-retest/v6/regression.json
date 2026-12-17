@@ -1,0 +1,55 @@
+{
+  "test_sha256": "feac04fc4ce6d7b24c427bee5e2cd73c64c224ee2a715a6d6a58a70c71aaca48",
+  "decisions": [
+    {
+      "id": "test-v6-001",
+      "would_answer": true,
+      "missing_operations": [],
+      "answered": true
+    },
+    {
+      "id": "test-v6-002",
+      "would_answer": true,
+      "missing_operations": [],
+      "answered": true
+    },
+    {
+      "id": "test-v6-003",
+      "would_answer": false,
+      "missing_operations": [],
+      "answered": true
+    },
+    {
+      "id": "test-v6-004",
+      "would_answer": true,
+      "missing_operations": [],
+      "answered": true
+    },
+    {
+      "id": "test-v6-005",
+      "would_answer": false,
+      "missing_operations": [],
+      "answered": false
+    },
+    {
+      "id": "test-v6-006",
+      "would_answer": false,
+      "missing_operations": [],
+      "answered": false
+    },
+    {
+      "id": "test-v6-007",
+      "would_answer": true,
+      "missing_operations": [
+        "group"
+      ],
+      "answered": false
+    },
+    {
+      "id": "test-v6-008",
+      "would_answer": false,
+      "missing_operations": [],
+      "answered": false
+    }
+  ]
+}
