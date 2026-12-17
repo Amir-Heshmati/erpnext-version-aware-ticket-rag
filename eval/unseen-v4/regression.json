@@ -1,0 +1,93 @@
+{
+  "test_sha256": "4729bcce53d9b0da88fdf958c9e673a7f1e04c5a0b34e04f5c3b6e80da33b127",
+  "decisions": [
+    {
+      "id": "test-v4-001",
+      "would_answer": true,
+      "missing_operations": [],
+      "answered": true
+    },
+    {
+      "id": "test-v4-002",
+      "would_answer": true,
+      "missing_operations": [],
+      "answered": true
+    },
+    {
+      "id": "test-v4-003",
+      "would_answer": false,
+      "missing_operations": [],
+      "answered": false
+    },
+    {
+      "id": "test-v4-004",
+      "would_answer": true,
+      "missing_operations": [],
+      "answered": true
+    },
+    {
+      "id": "test-v4-005",
+      "would_answer": true,
+      "missing_operations": [],
+      "answered": true
+    },
+    {
+      "id": "test-v4-006",
+      "would_answer": true,
+      "missing_operations": [],
+      "answered": true
+    },
+    {
+      "id": "test-v4-007",
+      "would_answer": false,
+      "missing_operations": [],
+      "answered": false
+    },
+    {
+      "id": "test-v4-008",
+      "would_answer": true,
+      "missing_operations": [],
+      "answered": true
+    },
+    {
+      "id": "test-v4-009",
+      "would_answer": true,
+      "missing_operations": [],
+      "answered": true
+    },
+    {
+      "id": "test-v4-010",
+      "would_answer": true,
+      "missing_operations": [
+        "group"
+      ],
+      "answered": false
+    },
+    {
+      "id": "test-v4-011",
+      "would_answer": false,
+      "missing_operations": [],
+      "answered": false
+    },
+    {
+      "id": "test-v4-012",
+      "would_answer": true,
+      "missing_operations": [
+        "copy"
+      ],
+      "answered": false
+    },
+    {
+      "id": "test-v4-013",
+      "would_answer": false,
+      "missing_operations": [],
+      "answered": false
+    },
+    {
+      "id": "test-v4-014",
+      "would_answer": false,
+      "missing_operations": [],
+      "answered": false
+    }
+  ]
+}

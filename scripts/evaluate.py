@@ -87,15 +87,19 @@ def main():
     modes.add_argument("--relevance-trial", action="store_true")
     modes.add_argument("--evidence-trial", action="store_true")
     modes.add_argument("--bilingual-trial", action="store_true")
+    modes.add_argument("--action-guard-trial", action="store_true")
+    parser.add_argument("--unseen", action="store_true", help="Use test-v4 with the action guard trial")
     parser.add_argument("--dev-audit", type=Path, help="Reuse recorded development margins for a relevance trial")
     args = parser.parse_args()
     if args.dev_audit and not args.relevance_trial:
         parser.error("--dev-audit requires --relevance-trial")
+    if args.unseen and not args.action_guard_trial:
+        parser.error("--unseen requires --action-guard-trial")
     args.output.mkdir(parents=True, exist_ok=True)
-    corpus = EVAL / "corpus-v1.csv"
-    test = EVAL / "test-v1.jsonl"
+    corpus = EVAL / ("corpus-v4.csv" if args.unseen else "corpus-v1.csv")
+    test = EVAL / ("test-v4.jsonl" if args.unseen else "test-v1.jsonl")
     notebook = ROOT / "erpnext_ticket_rag.ipynb"
-    manifest = json.loads((EVAL / "test-v1-manifest.json").read_text(encoding="utf-8"))
+    manifest = json.loads((EVAL / ("test-v4-manifest.json" if args.unseen else "test-v1-manifest.json")).read_text(encoding="utf-8"))
     for path, key in [(corpus, "corpus_sha256"), (test, "test_sha256")]:
         if sha256(path) != manifest[key]:
             raise ValueError(f"{path.name} differs from its frozen hash")
@@ -131,7 +135,7 @@ def main():
     packages = ("chromadb", "sentence-transformers", "transformers", "torch", "pandas",
                 "rank-bm25", "numpy", "huggingface-hub", "tokenizers", "sentencepiece")
     installed = {package: version(package) for package in packages}
-    if diagnostic or args.relevance_trial or args.evidence_trial or args.bilingual_trial:
+    if diagnostic or args.relevance_trial or args.evidence_trial or args.bilingual_trial or args.action_guard_trial:
         expected_config = json.loads((EVAL / "baseline-v1/baseline-config.json").read_text(encoding="utf-8"))
         if any(model != expected_config["models"][role] for role, model in revisions.items()):
             raise ValueError("Model revisions differ from the baseline")
@@ -157,7 +161,7 @@ def main():
     scope = {}
     exec(compile(code[2], "<notebook cell 2>", "exec"), scope)
     tickets = scope["pd"].read_csv(corpus, dtype=str, keep_default_na=False, encoding="utf-8-sig")
-    if len(tickets) != 35 or tickets.duplicated(["ticket_id", "affected_version"]).any():
+    if len(tickets) != (39 if args.unseen else 35) or tickets.duplicated(["ticket_id", "affected_version"]).any():
         raise ValueError("Unexpected corpus records")
     scope.update(csv_path=corpus, tickets=tickets, expanded=tickets)
     replacements = {
@@ -184,6 +188,11 @@ def main():
     cases = [json.loads(line) for line in inputs.read_text(encoding="utf-8").splitlines()]
     if diagnostic:
         diagnose_stages(scope, tickets, cases, args.output / ("dev-decisions.jsonl" if args.diagnose_dev else "test-decisions.jsonl"))
+        return
+    if args.action_guard_trial:
+        from action_guard_trial import compare
+
+        compare(scope, tickets, EVAL, args.output, write_json, sha256, unseen=args.unseen)
         return
     if args.bilingual_trial:
         from bilingual_trial import compare
