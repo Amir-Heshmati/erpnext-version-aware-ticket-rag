@@ -6,6 +6,9 @@ import re
 REQUEST_CLAUSE = re.compile(
     r"(?i)\b(?:i|we)\s+(?:need|want|would like)\b"
     r"|\bhow\s+(?:do|can|should|would)\s+(?:i|we)\b"
+    r"|\b(?:can|could|would|will)\s+you\s+(?:please\s+)?"
+    r"(?=(?:group|cluster|sort|reorder|copy|duplicate|clone|replicate|export|delete|remove)\b)"
+    r"|\bplease\s+(?=(?:group|cluster|sort|reorder|copy|duplicate|clone|replicate|export|delete|remove)\b)"
     r"|می[‌ ]?(?:خواهم|خواهیم|خوام|خوایم)|چگونه|چطور|چه[‌ ]?طور"
 )
 OPERATIONS = {

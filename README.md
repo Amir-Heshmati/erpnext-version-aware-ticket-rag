@@ -28,6 +28,20 @@ The notebook converts ticket titles and problem descriptions into multilingual M
 
 ## Evaluation
 
+### Current bilingual answer results
+
+The [live Colab evaluation](eval/export-retest/README.md) tested the explicit-action policy on 32 questions. A complete answer must preserve the required claims and cite the correct ticket and branch pull request.
+
+| Suite | Complete documented answers | Correct abstentions on unsupported questions |
+| --- | ---: | ---: |
+| `test-v3` regression | 6/6 | 6/6 |
+| `test-v4` four new defect families | 6/8 | 6/6 |
+| `test-v5` new wording on known families | 1/2 | 4/4 |
+
+The policy rejected the unsupported Pick List grouping and historical exchange rate export requests. It abstained on two documented Persian questions in `test-v4` and one documented English question in `test-v5`. The [evaluation protocol](eval/README.md) provides the frozen labels, scoring rubric, and earlier experiments.
+
+### Retrieval and early notebook tests
+
 Retrieval was evaluated on 22 queries with one reference ticket per query, using 17 distinct tickets and 18 version-specific records. Recall@K is the fraction of queries whose reference ticket appeared in the first K results.
 
 | Retrieval method | Recall@1 | Recall@2 | Recall@3 | Median retrieval time |
@@ -44,16 +58,16 @@ Times are from the saved Colab run and cover retrieval only. Each query is timed
 
 The BOM example was used to refine the relevance check and then rerun as part of the same suite. These results describe the included cases and dataset.
 
-### Bilingual answer evaluation
+### Previous bilingual regression
 
-The [evaluation protocol](eval/README.md) records the source tickets, frozen questions, scoring rubric, and Colab results. The latest [regression report](eval/bilingual-v3/original-path-replay/README.md) compares the notebook baseline with two experimental verification policies on the same 12 questions.
+The [evaluation protocol](eval/README.md) records the source tickets, frozen questions, scoring rubric, and Colab results. The [earlier regression report](eval/bilingual-v3/original-path-replay/README.md) compares the notebook baseline with two experimental verification policies on the same 12 questions.
 
 | Metric | Notebook baseline | Bilingual rescue | Rescue with original-path veto |
 | --- | ---: | ---: | ---: |
 | Complete answer with the correct ticket and PR | 2/6 | 6/6 | 6/6 |
 | Correct abstention when the corpus lacks evidence | 4/6 | 4/6 | 5/6 |
 
-The final policy still gave an unrelated answer to a question about grouping Pick Lists by aisle. The test uses new Persian and English formulations of previously evaluated defect families. The current demo uses the bilingual verification policy with the explicit-action check. The original notebook policy is the baseline in this table.
+In this earlier run, the veto variant still answered a request to group Pick Lists by aisle. The later explicit-action check rejected that request.
 
 To reproduce the regression comparison with the saved Colab scores and manual text grades, run these commands from the repository root with Python 3.10 or later. This replay requires no model downloads.
 
@@ -61,8 +75,6 @@ To reproduce the regression comparison with the saved Colab scores and manual te
 python scripts/replay_original_path.py --results eval/bilingual-v3
 python scripts/summarize_evidence.py --results eval/bilingual-v3/original-path-replay --test eval/test-v3.jsonl
 ```
-
-The [Persian export retest](eval/export-retest/README.md) reports live Colab results for 32 questions, including the fresh wording suite.
 
 ## Data
 
