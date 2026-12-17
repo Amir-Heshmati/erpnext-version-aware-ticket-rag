@@ -5,3 +5,4 @@ test-v2.jsonl text eol=lf
 test-v3.jsonl text eol=lf
 test-v4.jsonl text eol=lf
 corpus-v4.csv text eol=lf
+test-v5.jsonl text eol=lf
