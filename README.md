@@ -17,7 +17,7 @@ The documented fix calculates the billed proportion from quantities when landed 
 
 ## Run in Google Colab
 
-1. Download [erpnext_ticket_rag.ipynb](erpnext_ticket_rag.ipynb) and both CSVs listed below. Open [Google Colab](https://colab.research.google.com/), choose **File → Upload notebook**, and select the notebook.
+1. Open the [demo notebook in Google Colab](https://colab.research.google.com/github/Amir-Heshmati/erpnext-version-aware-ticket-rag/blob/main/erpnext_ticket_rag.ipynb). You can also download [erpnext_ticket_rag.ipynb](erpnext_ticket_rag.ipynb) and upload it from Colab's **File** menu.
 2. In Colab's **Files** panel, upload [erpnext_tickets.csv](erpnext_tickets.csv) and [erpnext_tickets_expanded.csv](erpnext_tickets_expanded.csv) to the runtime's root working directory. Keep their original names.
 3. Choose **Runtime → Run all**. The first run installs Python dependencies and downloads the embedding and language models. Upload the CSVs again after starting a fresh runtime.
 4. The last cell runs all preset examples by default. To ask your own question, choose the last option in the mode menu (manual input), fill in `version` and `question`, and run that cell again. Use an exact version from the `affected_version` column.
