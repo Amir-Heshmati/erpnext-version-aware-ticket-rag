@@ -3,3 +3,5 @@ test-v1.jsonl text eol=lf
 bilingual-v3/original-path-replay/paired-predictions.jsonl text eol=lf
 test-v2.jsonl text eol=lf
 test-v3.jsonl text eol=lf
+test-v4.jsonl text eol=lf
+corpus-v4.csv text eol=lf
