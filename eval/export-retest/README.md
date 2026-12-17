@@ -20,3 +20,5 @@ policy. The two positive Persian misses in test-v4 also remain.
 
 The guard recognizes a bounded set of explicit actions and request phrases.
 The fresh wording test reuses previously indexed defect families.
+
+A fresh Colab runtime executed the demo cells with the original two CSVs staged before the run. The two-version citation assertions passed. The manual-input branch returned issue 71595 and PR 71613 for the supported example and abstained on a manual request without evidence. [Smoke test result](demo-smoke.json).

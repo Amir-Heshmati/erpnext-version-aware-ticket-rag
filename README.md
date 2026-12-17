@@ -53,7 +53,7 @@ The [evaluation protocol](eval/README.md) records the source tickets, frozen que
 | Complete answer with the correct ticket and PR | 2/6 | 6/6 | 6/6 |
 | Correct abstention when the corpus lacks evidence | 4/6 | 4/6 | 5/6 |
 
-The final policy still gave an unrelated answer to a question about grouping Pick Lists by aisle. The test uses new Persian and English formulations of previously evaluated defect families. The notebook demo uses the baseline policy.
+The final policy still gave an unrelated answer to a question about grouping Pick Lists by aisle. The test uses new Persian and English formulations of previously evaluated defect families. The current demo uses the bilingual verification policy with the explicit-action check. The original notebook policy is the baseline in this table.
 
 To reproduce the regression comparison with the saved Colab scores and manual text grades, run these commands from the repository root with Python 3.10 or later. This replay requires no model downloads.
 
