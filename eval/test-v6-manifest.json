@@ -1,0 +1,7 @@
+{
+  "corpus_sha256": "45718030d386ffa94e77cb856a62bde0cb734923d75334985fcc7f9064d14741",
+  "test_sha256": "feac04fc4ce6d7b24c427bee5e2cd73c64c224ee2a715a6d6a58a70c71aaca48",
+  "answerable": 4,
+  "unsupported": 4,
+  "positive_families": 2
+}
