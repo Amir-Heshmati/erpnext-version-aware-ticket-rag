@@ -1,2 +1,5 @@
 corpus-v1.csv text eol=lf
 test-v1.jsonl text eol=lf
+bilingual-v3/original-path-replay/paired-predictions.jsonl text eol=lf
+test-v2.jsonl text eol=lf
+test-v3.jsonl text eol=lf

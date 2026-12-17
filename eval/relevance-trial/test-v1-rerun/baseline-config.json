@@ -1,0 +1,50 @@
+{
+  "notebook_sha256": "c1b4f255a0d322e14a006beded6f1ae38086b88bf65d9f05e2800aef7c338471",
+  "corpus_sha256": "b7fe3e0685d4c6c0ada1dc538d13a56317131fde8a9a41e42d3f5dde3153cb7d",
+  "test_sha256": "cfd2e0c81278ca5bc03323df267845881ca4839c6f617a8b63779f60398b3949",
+  "models": {
+    "embedding": {
+      "repo": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+    },
+    "generator": {
+      "repo": "google/flan-t5-small",
+      "revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab"
+    },
+    "verifier": {
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+    }
+  },
+  "package_versions": {
+    "chromadb": "1.5.9",
+    "sentence-transformers": "5.7.0",
+    "transformers": "5.24.1",
+    "torch": "2.14.1+cpu",
+    "pandas": "2.2.3",
+    "rank-bm25": "0.2.2",
+    "numpy": "2.4.6",
+    "huggingface-hub": "1.33.0",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3"
+  },
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "device": "cpu",
+  "torch_threads": 4,
+  "cosine_threshold": 0.35,
+  "prompt_source": "Unmodified notebook cells 10, 13 and 15; source hashes below.",
+  "implementation_source_sha256": {
+    "2": "836223093bcbda18be6399e56c89d582c2ef4f333e82a4467d8de36ed0ae604e",
+    "4": "8c521a8678bee5db19db65bc3bc598338ea3c4c68cfd4bc97e3dda41d8fa98dc",
+    "5": "9b19f4370fef0f4ceb8bcbd405007a2cab6c65ef17cbe9871264ec738e18b14f",
+    "8": "a9b1715aa1c22bc5adc2dad01c996d5c236a5306e067e30adae8b325301cbe6f",
+    "10": "51c8207550203a29db31e7affe1d80758fec6c105df6a799058e702ef84a9eaa",
+    "13": "ddc2a4e4c08e800de41aee024a0a7728b3655793b2bd158a2846ead14d483f5e",
+    "15": "199be5c8752d44da2952b7f6612aa6caa58b75baaaf986aa1d85d08b10be9ec8"
+  },
+  "retrieval_depth": 10,
+  "answer_candidate_depth": 3,
+  "relevance_calibration_sha256": "35bfb84b38fb6895aca3c63c858f013de4b56787fb2f6a634598f776c034dcd9",
+  "dev_probes_sha256": "a9652d337668aff1dd5253e70411340bdc76c7aa88e22c9e51fb06c0870bed0c"
+}

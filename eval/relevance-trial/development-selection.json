@@ -1,0 +1,989 @@
+{
+  "selection_rule": "Most correct dev rescues with zero incorrect rescues; prefer restricted rescue, then highest cutoff, to break ties.",
+  "selected": {
+    "cutoff": 0.5,
+    "restrict_action_requests": true,
+    "correct_rescues": 1,
+    "incorrect_rescues": 0
+  },
+  "grid": [
+    {
+      "cutoff": 0.0,
+      "restrict_action_requests": false,
+      "correct_rescues": 1,
+      "incorrect_rescues": 13
+    },
+    {
+      "cutoff": 0.5,
+      "restrict_action_requests": false,
+      "correct_rescues": 1,
+      "incorrect_rescues": 9
+    },
+    {
+      "cutoff": 1.0,
+      "restrict_action_requests": false,
+      "correct_rescues": 0,
+      "incorrect_rescues": 3
+    },
+    {
+      "cutoff": 1.5,
+      "restrict_action_requests": false,
+      "correct_rescues": 0,
+      "incorrect_rescues": 1
+    },
+    {
+      "cutoff": 2.0,
+      "restrict_action_requests": false,
+      "correct_rescues": 0,
+      "incorrect_rescues": 0
+    },
+    {
+      "cutoff": 3.0,
+      "restrict_action_requests": false,
+      "correct_rescues": 0,
+      "incorrect_rescues": 0
+    },
+    {
+      "cutoff": 0.0,
+      "restrict_action_requests": true,
+      "correct_rescues": 1,
+      "incorrect_rescues": 0
+    },
+    {
+      "cutoff": 0.5,
+      "restrict_action_requests": true,
+      "correct_rescues": 1,
+      "incorrect_rescues": 0
+    },
+    {
+      "cutoff": 1.0,
+      "restrict_action_requests": true,
+      "correct_rescues": 0,
+      "incorrect_rescues": 0
+    },
+    {
+      "cutoff": 1.5,
+      "restrict_action_requests": true,
+      "correct_rescues": 0,
+      "incorrect_rescues": 0
+    },
+    {
+      "cutoff": 2.0,
+      "restrict_action_requests": true,
+      "correct_rescues": 0,
+      "incorrect_rescues": 0
+    },
+    {
+      "cutoff": 3.0,
+      "restrict_action_requests": true,
+      "correct_rescues": 0,
+      "incorrect_rescues": 0
+    }
+  ],
+  "dev_audits": [
+    {
+      "id": "dev-001",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71595",
+      "cosine": 0.6361855829755827,
+      "general": true
+    },
+    {
+      "id": "dev-002",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71595",
+      "cosine": 0.6641014502695405,
+      "general": true
+    },
+    {
+      "id": "dev-003",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71623",
+      "cosine": 0.806634752824592,
+      "general": true
+    },
+    {
+      "id": "dev-004",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71754",
+      "cosine": 0.7138369405314697,
+      "general": true
+    },
+    {
+      "id": "dev-005",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71003",
+      "cosine": 0.7678856177427011,
+      "general": true
+    },
+    {
+      "id": "dev-006",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71073",
+      "cosine": 0.5610070890599184,
+      "general": true
+    },
+    {
+      "id": "dev-007",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70093",
+      "cosine": 0.6247480814945804,
+      "general": true
+    },
+    {
+      "id": "dev-008",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70094",
+      "cosine": 0.7747268017086322,
+      "general": true
+    },
+    {
+      "id": "dev-009",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70092",
+      "cosine": 0.6229561628380544,
+      "general": true
+    },
+    {
+      "id": "dev-010",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71645",
+      "cosine": 0.8979958570195551,
+      "general": true
+    },
+    {
+      "id": "dev-011",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70416",
+      "cosine": 0.5797935142863484,
+      "general": true
+    },
+    {
+      "id": "dev-012",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70654",
+      "cosine": 0.69816104289118,
+      "general": true
+    },
+    {
+      "id": "dev-013",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70789",
+      "cosine": 0.7279878991783739,
+      "general": true
+    },
+    {
+      "id": "dev-014",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70094",
+      "cosine": 0.597968958726122,
+      "general": true
+    },
+    {
+      "id": "dev-015",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70093",
+      "cosine": 0.5770769685456346,
+      "general": true
+    },
+    {
+      "id": "dev-016",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70076",
+      "cosine": 0.7924056052781572,
+      "general": true
+    },
+    {
+      "id": "dev-017",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71694",
+      "cosine": 0.5960142600825485,
+      "general": true
+    },
+    {
+      "id": "dev-018",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71134",
+      "cosine": 0.7062229176763134,
+      "general": true
+    },
+    {
+      "id": "dev-019",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "58446",
+      "cosine": 0.7298901876848728,
+      "general": true
+    },
+    {
+      "id": "dev-020",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70416",
+      "cosine": 0.8441014602908713,
+      "general": true
+    },
+    {
+      "id": "dev-021",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70654",
+      "cosine": 0.658683571093961,
+      "general": true
+    },
+    {
+      "id": "dev-022",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70789",
+      "cosine": 0.7134075474037513,
+      "general": true
+    },
+    {
+      "id": "dev-023",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71623",
+      "cosine": 0.8052286234554076,
+      "general": true
+    },
+    {
+      "id": "dev-024",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71754",
+      "cosine": 0.7792519923532458,
+      "general": true
+    },
+    {
+      "id": "dev-025",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71073",
+      "cosine": 0.7142197094473469,
+      "general": true
+    },
+    {
+      "id": "dev-026",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70654",
+      "cosine": 0.8312632891083662,
+      "general": true
+    },
+    {
+      "id": "dev-027",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70416",
+      "cosine": 0.7619386552615599,
+      "general": true
+    },
+    {
+      "id": "dev-028",
+      "answerable": false,
+      "margin": null,
+      "reference": false,
+      "original_accepts": false,
+      "action": null,
+      "ticket_id": "70789",
+      "cosine": 0.06425531739062991
+    },
+    {
+      "id": "dev-029",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71623",
+      "cosine": 0.3805231472720644,
+      "general": true
+    },
+    {
+      "id": "dev-030",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71754",
+      "cosine": 0.6491612140808732,
+      "general": true
+    },
+    {
+      "id": "dev-031",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71073",
+      "cosine": 0.6157167875666887,
+      "general": true
+    },
+    {
+      "id": "dev-032",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70654",
+      "cosine": 0.641807245684612,
+      "general": true
+    },
+    {
+      "id": "dev-033",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70416",
+      "cosine": 0.4624575232808597,
+      "general": true
+    },
+    {
+      "id": "dev-034",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71694",
+      "cosine": 0.5932996812135884,
+      "general": true
+    },
+    {
+      "id": "dev-035",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71645",
+      "cosine": 0.6909383655238668,
+      "general": true
+    },
+    {
+      "id": "dev-036",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71595",
+      "cosine": 0.7397507135638144,
+      "general": true
+    },
+    {
+      "id": "dev-037",
+      "answerable": false,
+      "margin": null,
+      "reference": false,
+      "original_accepts": false,
+      "action": null,
+      "ticket_id": "69603",
+      "cosine": 0.19230657422261377
+    },
+    {
+      "id": "dev-038",
+      "answerable": false,
+      "margin": null,
+      "reference": false,
+      "original_accepts": false,
+      "action": null,
+      "ticket_id": "71694",
+      "cosine": -0.06789955806565956
+    },
+    {
+      "id": "dev-039",
+      "answerable": false,
+      "margin": null,
+      "reference": false,
+      "original_accepts": false,
+      "action": null,
+      "ticket_id": "71595",
+      "cosine": 0.044735119182293184
+    },
+    {
+      "id": "dev-040",
+      "answerable": false,
+      "margin": 0.7573776245117188,
+      "reference": false,
+      "original_accepts": false,
+      "action": true,
+      "ticket_id": "70654",
+      "cosine": 0.4895943630242311,
+      "general": false
+    },
+    {
+      "id": "dev-041",
+      "answerable": false,
+      "margin": 1.0089302062988281,
+      "reference": false,
+      "original_accepts": false,
+      "action": true,
+      "ticket_id": "71595",
+      "cosine": 0.44945230214165044,
+      "general": false
+    },
+    {
+      "id": "dev-042",
+      "answerable": false,
+      "margin": 1.1395454406738281,
+      "reference": false,
+      "original_accepts": false,
+      "action": true,
+      "ticket_id": "71595",
+      "cosine": 0.39103628369331417,
+      "general": false
+    },
+    {
+      "id": "dev-043",
+      "answerable": false,
+      "margin": null,
+      "reference": false,
+      "original_accepts": false,
+      "action": null,
+      "ticket_id": "71073",
+      "cosine": 0.17466075892103275
+    },
+    {
+      "id": "dev-044",
+      "answerable": false,
+      "margin": 1.9772930145263672,
+      "reference": false,
+      "original_accepts": false,
+      "action": true,
+      "ticket_id": "71645",
+      "cosine": 0.3642018199159547,
+      "general": false
+    },
+    {
+      "id": "dev-045",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71789",
+      "cosine": 0.5552229970226682,
+      "general": true
+    },
+    {
+      "id": "dev-046",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "58446",
+      "cosine": 0.4471077148756226,
+      "general": true
+    },
+    {
+      "id": "dev-047",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70092",
+      "cosine": 0.6942536917676104,
+      "general": true
+    },
+    {
+      "id": "dev-048",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70076",
+      "cosine": 0.7117289843779147,
+      "general": true
+    },
+    {
+      "id": "dev-049",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71003",
+      "cosine": 0.6982561233722893,
+      "general": true
+    },
+    {
+      "id": "dev-050",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71134",
+      "cosine": 0.6726188331881807,
+      "general": true
+    },
+    {
+      "id": "dev-051",
+      "answerable": false,
+      "margin": 0.4575233459472656,
+      "reference": false,
+      "original_accepts": false,
+      "action": true,
+      "ticket_id": "71789",
+      "cosine": 0.3797855703118733,
+      "general": false
+    },
+    {
+      "id": "dev-052",
+      "answerable": false,
+      "margin": null,
+      "reference": false,
+      "original_accepts": false,
+      "action": null,
+      "ticket_id": "58446",
+      "cosine": 0.24355893305043985
+    },
+    {
+      "id": "dev-053",
+      "answerable": false,
+      "margin": 0.7689971923828125,
+      "reference": false,
+      "original_accepts": false,
+      "action": true,
+      "ticket_id": "70092",
+      "cosine": 0.5542468472572748,
+      "general": false
+    },
+    {
+      "id": "dev-054",
+      "answerable": false,
+      "margin": null,
+      "reference": false,
+      "original_accepts": false,
+      "action": false,
+      "ticket_id": "70416",
+      "cosine": 0.6899684416079084,
+      "general": true
+    },
+    {
+      "id": "dev-055",
+      "answerable": false,
+      "margin": null,
+      "reference": false,
+      "original_accepts": false,
+      "action": null,
+      "ticket_id": "71003",
+      "cosine": 0.34081359792890886
+    },
+    {
+      "id": "dev-056",
+      "answerable": false,
+      "margin": 0.44655609130859375,
+      "reference": false,
+      "original_accepts": false,
+      "action": true,
+      "ticket_id": "71134",
+      "cosine": 0.4714100001063809,
+      "general": false
+    },
+    {
+      "id": "dev-057",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71595",
+      "cosine": 0.8745320924506546,
+      "general": true
+    },
+    {
+      "id": "dev-058",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71595",
+      "cosine": 0.8745320924506546,
+      "general": true
+    },
+    {
+      "id": "dev-059",
+      "answerable": false,
+      "margin": null,
+      "reference": false,
+      "original_accepts": false,
+      "action": null
+    },
+    {
+      "id": "dev-060",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71595",
+      "cosine": 0.8263382474332173,
+      "general": true
+    },
+    {
+      "id": "dev-061",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71595",
+      "cosine": 0.8263382474332173,
+      "general": true
+    },
+    {
+      "id": "probe-01",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71754",
+      "cosine": 0.578057735043267,
+      "general": true
+    },
+    {
+      "id": "probe-02",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": false,
+      "action": null,
+      "ticket_id": "71623",
+      "cosine": 0.3342008541649438
+    },
+    {
+      "id": "probe-03",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71073",
+      "cosine": 0.5394530104425868,
+      "general": true
+    },
+    {
+      "id": "probe-04",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70654",
+      "cosine": 0.6159012338545877,
+      "general": true
+    },
+    {
+      "id": "probe-05",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70416",
+      "cosine": 0.48370540728678124,
+      "general": true
+    },
+    {
+      "id": "probe-06",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71694",
+      "cosine": 0.5480485563404447,
+      "general": true
+    },
+    {
+      "id": "probe-07",
+      "answerable": true,
+      "margin": 0.7553958892822266,
+      "reference": true,
+      "original_accepts": false,
+      "action": true,
+      "ticket_id": "70789",
+      "cosine": 0.6735270325691178,
+      "general": false
+    },
+    {
+      "id": "probe-08",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71134",
+      "cosine": 0.5469818121478638,
+      "general": true
+    },
+    {
+      "id": "probe-09",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "71003",
+      "cosine": 0.5469120731038841,
+      "general": true
+    },
+    {
+      "id": "probe-10",
+      "answerable": true,
+      "margin": null,
+      "reference": true,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70092",
+      "cosine": 0.7490288313723996,
+      "general": true
+    },
+    {
+      "id": "probe-11",
+      "answerable": false,
+      "margin": 0.5251140594482422,
+      "reference": false,
+      "original_accepts": false,
+      "action": true,
+      "ticket_id": "71754",
+      "cosine": 0.49893239160222597,
+      "general": false
+    },
+    {
+      "id": "probe-12",
+      "answerable": false,
+      "margin": null,
+      "reference": false,
+      "original_accepts": false,
+      "action": null,
+      "ticket_id": "71623",
+      "cosine": 0.29485097440760066
+    },
+    {
+      "id": "probe-13",
+      "answerable": false,
+      "margin": 0.7139167785644531,
+      "reference": false,
+      "original_accepts": false,
+      "action": true,
+      "ticket_id": "71073",
+      "cosine": 0.52278239142096,
+      "general": false
+    },
+    {
+      "id": "probe-14",
+      "answerable": false,
+      "margin": null,
+      "reference": false,
+      "original_accepts": false,
+      "action": null,
+      "ticket_id": "70654",
+      "cosine": 0.3392020615332357
+    },
+    {
+      "id": "probe-15",
+      "answerable": false,
+      "margin": null,
+      "reference": false,
+      "original_accepts": true,
+      "action": true,
+      "ticket_id": "70416",
+      "cosine": 0.4602007871124691,
+      "general": true
+    },
+    {
+      "id": "probe-16",
+      "answerable": false,
+      "margin": null,
+      "reference": false,
+      "original_accepts": false,
+      "action": null,
+      "ticket_id": "71595",
+      "cosine": 0.24899751543685783
+    },
+    {
+      "id": "probe-17",
+      "answerable": false,
+      "margin": 0.7424716949462891,
+      "reference": false,
+      "original_accepts": false,
+      "action": true,
+      "ticket_id": "70789",
+      "cosine": 0.6439632770898189,
+      "general": false
+    },
+    {
+      "id": "probe-18",
+      "answerable": false,
+      "margin": 0.4435710906982422,
+      "reference": false,
+      "original_accepts": false,
+      "action": true,
+      "ticket_id": "71134",
+      "cosine": 0.4685174676128257,
+      "general": false
+    },
+    {
+      "id": "probe-19",
+      "answerable": false,
+      "margin": 0.41562652587890625,
+      "reference": false,
+      "original_accepts": false,
+      "action": true,
+      "ticket_id": "71003",
+      "cosine": 0.4899173872763559,
+      "general": false
+    },
+    {
+      "id": "probe-20",
+      "answerable": false,
+      "margin": 0.5580825805664062,
+      "reference": false,
+      "original_accepts": false,
+      "action": true,
+      "ticket_id": "70092",
+      "cosine": 0.6134398396246982,
+      "general": false
+    }
+  ],
+  "prompt": "Classify whether the documented fix answers the user's actual support question.\nA = the fix addresses the same defect or requested action, including paraphrases and Persian.\nB = the fix addresses a different defect, different action, or only the same feature.\nA fix for the exact symptom is enough when the user asks how to resolve that symptom.\nA fix for displaying a quantity does not explain how to copy a row.\nReply with just A or B.",
+  "examples": [
+    [
+      "The document is fully invoiced but still says partly billed after changing ordered quantity.",
+      "An edited sales order keeps a stale billing status.",
+      "Recompute billing status after updating the billed percentage.",
+      "A"
+    ],
+    [
+      "Rows are visible but I need to export them on a schedule.",
+      "Rows are missing from the list.",
+      "Show the missing rows in the list.",
+      "B"
+    ],
+    [
+      "اعداد در گزارش با واحد انبار برچسب می‌خورند ولی باید واحد همان ردیف نمایش داده شود.",
+      "The report uses a stock unit where a row-specific unit is expected.",
+      "Show the unit stored on the row next to its quantity.",
+      "A"
+    ],
+    [
+      "The stock unit is correct. How do I convert this report to a PDF automatically?",
+      "The report shows a stock unit instead of the row unit.",
+      "Display the row unit alongside its quantity.",
+      "B"
+    ]
+  ]
+}

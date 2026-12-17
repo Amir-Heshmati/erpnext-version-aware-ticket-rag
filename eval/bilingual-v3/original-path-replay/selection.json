@@ -1,0 +1,23 @@
+{
+  "fa": {
+    "checks": [
+      [
+        "cosine",
+        0.47
+      ],
+      [
+        "fix_gap",
+        0.04
+      ]
+    ],
+    "correct_retained": 13,
+    "wrong_before": 4,
+    "wrong_after": 2
+  },
+  "en": {
+    "checks": [],
+    "correct_retained": 45,
+    "wrong_before": 1,
+    "wrong_after": 1
+  }
+}

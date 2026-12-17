@@ -1,0 +1,111 @@
+{
+  "cases": 24,
+  "replay_differences": [],
+  "positive_outcomes": {
+    "accepted": 4,
+    "general_relevance_rejected": 10
+  },
+  "negative_outcomes": {
+    "no_candidate": 2,
+    "below_cosine": 2,
+    "general_relevance_rejected": 6
+  },
+  "baseline_false_rejections_with_correct_top_reference": [
+    {
+      "id": "test-v1-003",
+      "language": "en",
+      "candidate_ticket_id": "70262",
+      "cosine": 0.4421336548865562,
+      "general_relevance": false,
+      "requested_action": true,
+      "action_reached_in_production": false,
+      "outcome": "general_relevance_rejected"
+    },
+    {
+      "id": "test-v1-004",
+      "language": "fa",
+      "candidate_ticket_id": "70057",
+      "cosine": 0.47582113319678954,
+      "general_relevance": false,
+      "requested_action": true,
+      "action_reached_in_production": false,
+      "outcome": "general_relevance_rejected"
+    },
+    {
+      "id": "test-v1-005",
+      "language": "en",
+      "candidate_ticket_id": "70056",
+      "cosine": 0.5926313077099251,
+      "general_relevance": false,
+      "requested_action": true,
+      "action_reached_in_production": false,
+      "outcome": "general_relevance_rejected"
+    },
+    {
+      "id": "test-v1-009",
+      "language": "en",
+      "candidate_ticket_id": "70027",
+      "cosine": 0.6619257676841113,
+      "general_relevance": false,
+      "requested_action": true,
+      "action_reached_in_production": false,
+      "outcome": "general_relevance_rejected"
+    },
+    {
+      "id": "test-v1-010",
+      "language": "fa",
+      "candidate_ticket_id": "70017",
+      "cosine": 0.6238586923403845,
+      "general_relevance": false,
+      "requested_action": true,
+      "action_reached_in_production": false,
+      "outcome": "general_relevance_rejected"
+    },
+    {
+      "id": "test-v1-011",
+      "language": "en",
+      "candidate_ticket_id": "69603",
+      "cosine": 0.5908743988723923,
+      "general_relevance": false,
+      "requested_action": true,
+      "action_reached_in_production": false,
+      "outcome": "general_relevance_rejected"
+    },
+    {
+      "id": "test-v1-012",
+      "language": "fa",
+      "candidate_ticket_id": "69596",
+      "cosine": 0.4509853554500231,
+      "general_relevance": false,
+      "requested_action": true,
+      "action_reached_in_production": false,
+      "outcome": "general_relevance_rejected"
+    },
+    {
+      "id": "test-v1-013",
+      "language": "en",
+      "candidate_ticket_id": "69519",
+      "cosine": 0.7162127009852388,
+      "general_relevance": false,
+      "requested_action": true,
+      "action_reached_in_production": false,
+      "outcome": "general_relevance_rejected"
+    },
+    {
+      "id": "test-v1-014",
+      "language": "fa",
+      "candidate_ticket_id": "69416",
+      "cosine": 0.6318607219844935,
+      "general_relevance": false,
+      "requested_action": true,
+      "action_reached_in_production": false,
+      "outcome": "general_relevance_rejected"
+    }
+  ],
+  "first_failing_stage": {
+    "general_relevance_rejected": 9
+  },
+  "stage_pairs": {
+    "general=False, action=True": 9
+  }
+}

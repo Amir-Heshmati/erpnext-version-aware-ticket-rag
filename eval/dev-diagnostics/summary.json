@@ -1,0 +1,25 @@
+{
+  "cases": 61,
+  "positive_outcomes": {
+    "accepted": 45
+  },
+  "negative_outcomes": {
+    "below_cosine": 7,
+    "general_relevance_rejected": 7,
+    "requested_action_rejected": 1,
+    "no_candidate": 1
+  },
+  "correct_top_reference": [
+    45,
+    45
+  ],
+  "correct_top_reference_outcomes": {
+    "accepted": 45
+  },
+  "incorrect_top_reference_accepted": 0,
+  "correct_top_eligible_stage_pairs": {
+    "general=True, action=True": 45
+  },
+  "correct_top_general_rejection_ids": [],
+  "correct_top_action_rejection_ids": []
+}

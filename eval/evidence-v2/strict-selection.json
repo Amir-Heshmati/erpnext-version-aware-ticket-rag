@@ -1,0 +1,9 @@
+{
+  "mode": "veto",
+  "feature": 0.0,
+  "symptom": 0.0,
+  "correct": 47,
+  "wrong": 1,
+  "unsupported_abstained": 25,
+  "new_wrong": 0
+}

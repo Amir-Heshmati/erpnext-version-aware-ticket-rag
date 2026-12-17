@@ -1,0 +1,9 @@
+id,mode,text_score,reason
+test-v2-001,baseline,0,The system abstained on this documented issue.
+test-v2-001,evidence,0,The system abstained on this documented issue.
+test-v2-002,baseline,0,The system abstained on this documented issue.
+test-v2-002,evidence,0,The system abstained on this documented issue.
+test-v2-003,baseline,0,The system abstained on this documented issue.
+test-v2-003,evidence,0,The system abstained on this documented issue.
+test-v2-004,baseline,0,The system abstained on this documented issue.
+test-v2-004,evidence,0,The system abstained on this documented issue.

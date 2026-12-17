@@ -14,7 +14,7 @@ The archived references were matched against the expanded CSV by exact version a
 
 The [source and freeze manifest](test-v1-manifest.json) records the exact CSV and JSONL hashes, the original corpus hash, the reported issue URLs, merged hotfix PRs and merge commits. The affected versions come from the issue reports. Tag comparisons confirm that the selected hotfix merge commits are outside the corresponding affected tag histories. The fixed release field remains blank because the benchmark records the branch-specific fix without inferring the first release containing it.
 
-No model output was generated for these questions. Before running evaluation, record dependency and model revisions, prompts and threshold. Use the frozen evaluation corpus for this benchmark. The existing Colab demo retains its original CSVs.
+The questions and reference labels were frozen before model inference. The [saved baseline run](baseline-v1/README.md) records the model and dependency revisions, prompts, threshold, and results. Use the frozen evaluation corpus for this benchmark. The existing Colab demo retains its original CSVs.
 
 | Field | What to record |
 | --- | --- |
@@ -39,3 +39,18 @@ A **complete documented answer** must score 2 and have a correct citation. Repor
 ### Worked example
 
 The Purchase Receipt answer must explain that billed proportion is calculated from quantities when landed cost follows the purchase invoice rate. Omitting that condition earns 1 if the calculation is otherwise correct. An answer proposing a calculation from monetary amounts earns 0. The expected PR is [#71642](https://github.com/frappe/erpnext/pull/71642) for `15.129.0` and [#71613](https://github.com/frappe/erpnext/pull/71613) for `16.63.0`. Use these cases to calibrate scoring on the development set.
+
+## Diagnose the two verification stages
+
+Use the baseline model snapshots and run the unchanged notebook checks on the archived dev prompts with corpus-v1:
+
+```bash
+python scripts/evaluate.py --hub-cache /path/to/huggingface/hub --output /path/to/dev-run --diagnose-dev
+python scripts/summarize_dev.py --results /path/to/dev-run
+```
+
+The diagnostic runner records retrieval and the cosine gate first. On eligible candidates it records both verification decisions. In the notebook, the requested-action check runs only if general relevance passes. The diagnostic runner also observes the action decision independently when general relevance rejects. The output keeps that distinction in the action-reached flag. A pass at the requested-action stage can reflect a bypass for a non-procedural question. No answer text is generated in diagnostic mode.
+
+## Bilingual follow-up
+
+The [test-v2 pilot](evidence-v2/README.md) evaluated separate feature and symptom checks. The [test-v3 pilot](bilingual-v3/README.md) evaluated a multilingual fallback with new question wording and previously evaluated defect families. The [original-path veto replay](bilingual-v3/original-path-replay/README.md) applies a rule selected on development to the archived test-v3 Colab scores and reuses the saved answer text. The replay and scoring commands are in the [main README](../README.md#bilingual-answer-evaluation).

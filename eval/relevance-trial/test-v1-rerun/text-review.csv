@@ -1,0 +1,15 @@
+id,text_score,reason
+test-v1-001,0,The answer wraps UI strings and omits the DocType context for list-view indicators. It cites a different issue even though both issues share the PR.
+test-v1-002,2,The answer preserves the required use of the translation function to extract and translate the affected UI strings.
+test-v1-003,0,No answer was returned for this documented shipment contact fix.
+test-v1-004,0,No answer was returned for this documented bulk reconciliation lookup fix.
+test-v1-005,0,No answer was returned for these documented Gross Profit lookup optimizations.
+test-v1-006,0,No answer was returned for this documented subcontracted quantity fix.
+test-v1-007,0,The answer addresses General Ledger link columns instead of selecting the accounting dimension name only once in the picker.
+test-v1-008,2,The answer assigns the Valuation Rate Breakdown translation context to the generic calculation labels as required.
+test-v1-009,0,No answer was returned for this documented process loss quantity fix.
+test-v1-010,0,No answer was returned for this documented Pick List import fix.
+test-v1-011,0,No answer was returned for this documented General Ledger column fix.
+test-v1-012,0,No answer was returned for this documented Appointment fix.
+test-v1-013,0,No answer was returned for this documented legacy Job Card cost fix.
+test-v1-014,0,No answer was returned for this documented FIFO valuation fix.

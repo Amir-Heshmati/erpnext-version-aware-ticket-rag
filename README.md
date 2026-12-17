@@ -44,6 +44,24 @@ Times are from the saved Colab run and cover retrieval only. Each query is timed
 
 The BOM example was used to refine the relevance check and then rerun as part of the same suite. These results describe the included cases and dataset.
 
+### Bilingual answer evaluation
+
+The [evaluation protocol](eval/README.md) records the source tickets, frozen questions, scoring rubric, and Colab results. The latest [regression report](eval/bilingual-v3/original-path-replay/README.md) compares the notebook baseline with two experimental verification policies on the same 12 questions.
+
+| Metric | Notebook baseline | Bilingual rescue | Rescue with original-path veto |
+| --- | ---: | ---: | ---: |
+| Complete answer with the correct ticket and PR | 2/6 | 6/6 | 6/6 |
+| Correct abstention when the corpus lacks evidence | 4/6 | 4/6 | 5/6 |
+
+The final policy still gave an unrelated answer to a question about grouping Pick Lists by aisle. The test uses new Persian and English formulations of previously evaluated defect families. The notebook demo uses the baseline policy.
+
+To reproduce the regression comparison with the saved Colab scores and manual text grades, run these commands from the repository root with Python 3.10 or later. This replay requires no model downloads.
+
+```bash
+python scripts/replay_original_path.py --results eval/bilingual-v3
+python scripts/summarize_evidence.py --results eval/bilingual-v3/original-path-replay --test eval/test-v3.jsonl
+```
+
 ## Data
 
 - [erpnext_tickets.csv](erpnext_tickets.csv) is the initial collection used in the first notebook sections.
