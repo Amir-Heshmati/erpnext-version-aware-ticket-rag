@@ -1,0 +1,7 @@
+{
+  "timestamp_fix": "https://github.com/frappe/erpnext/pull/69088",
+  "demo_assertions_passed": true,
+  "manual_ticket": "71595",
+  "manual_fix": "https://github.com/frappe/erpnext/pull/71613",
+  "manual_unsupported_abstained": true
+}

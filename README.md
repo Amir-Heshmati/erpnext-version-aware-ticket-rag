@@ -30,13 +30,18 @@ The notebook converts ticket titles and problem descriptions into multilingual M
 
 ### Current bilingual answer results
 
-The [live Colab evaluation](eval/export-retest/README.md) tested the explicit-action policy on 32 questions. A complete answer must preserve the required claims and cite the correct ticket and branch pull request.
+The [latest live Colab regression](eval/timestamp-retest/README.md) covers 40 questions. The earlier [export evaluation](eval/export-retest/README.md) covered 32 questions. A complete answer must preserve the required claims and cite the correct ticket and branch pull request.
 
 | Suite | Complete documented answers | Correct abstentions on unsupported questions |
 | --- | ---: | ---: |
 | `test-v3` regression | 6/6 | 6/6 |
 | `test-v4` four new defect families | 6/8 | 6/6 |
 | `test-v5` new wording on known families | 1/2 | 4/4 |
+| `test-v6` targeted timestamp regression | 4/4 | 4/4 |
+
+The latest run preserved all 16 previously correct answers, recovered one documented Persian stock-ledger answer, and abstained on all 20 unsupported questions. Two separately worded positive timestamp development probes still received no answer.
+
+A [fresh Colab smoke test](eval/timestamp-retest/demo-smoke.json) passed the preset demo assertions and exercised the manual-input path. The billing and stock-ledger questions cited PRs #71613 and #69088, respectively. The unsupported BOM export question received an abstention.
 
 The policy rejected the unsupported Pick List grouping and historical exchange rate export requests. It abstained on two documented Persian questions in `test-v4` and one documented English question in `test-v5`. The [evaluation protocol](eval/README.md) provides the frozen labels, scoring rubric, and earlier experiments.
 
